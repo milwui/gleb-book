@@ -1,0 +1,300 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="robots" content="noindex, nofollow">
+
+    <title>Для тебя, мой любимый ♡</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Атмосферный фон -->
+    <div id="atmosphere">
+        <div class="moon"></div>
+        <div id="stars"></div>
+        <div id="fireflies"></div>
+        <div class="forest forest-back"></div>
+        <div class="forest forest-front"></div>
+        <div class="fog"></div>
+    </div>
+
+    <!-- Вступительный экран -->
+    <section id="welcome" class="screen">
+
+        <div class="welcome-content">
+
+            <div class="small-caption">
+                ОДНА ИСТОРИЯ. ДВЕ ДУШИ.
+            </div>
+
+            <div class="ornament">✧ ─── ☾ ─── ✧</div>
+
+            <h1>
+                Для тебя,<br>
+                <span>мой любимый</span>
+            </h1>
+
+            <p class="welcome-date">
+                03.12.2023 — ∞
+            </p>
+
+            <p class="welcome-description">
+                Среди миллиардов людей<br>
+                я встретила именно тебя.
+            </p>
+
+            <button id="openBook" class="gold-button">
+                Открыть нашу историю ♡
+            </button>
+
+            <p class="signature">
+                С любовью, твоя Милена
+            </p>
+
+            <div class="music-hint">
+                ♫ Лучше читать в наушниках
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Основная книга -->
+    <section id="reader" class="screen hidden">
+
+        <!-- Верхнее меню -->
+        <header class="reader-header">
+
+            <button id="homeButton" class="icon-button">
+                ⌂
+            </button>
+
+            <div class="reader-title">
+                Наша история
+                <small>03.12.2023 — ∞</small>
+            </div>
+
+            <button id="contentsButton" class="icon-button">
+                ☰
+            </button>
+
+            <button id="musicButton" class="icon-button">
+                ♫
+            </button>
+
+        </header>
+
+        <!-- Страницы книги -->
+        <main class="book-container">
+
+            <div id="book" class="book">
+
+                <div id="leftPage" class="book-page">
+                    <img id="leftImage" alt="Страница книги">
+                </div>
+
+                <div id="rightPage" class="book-page">
+                    <img id="rightImage" alt="Страница книги">
+                </div>
+
+            </div>
+
+        </main>
+
+        <!-- Навигация -->
+        <nav class="book-navigation">
+
+            <button id="prevButton" class="nav-button">
+                ←
+            </button>
+
+            <div class="page-indicator">
+                <span id="pageNumber">1 / 19</span>
+
+                <div class="progress-track">
+                    <div id="progressBar"></div>
+                </div>
+            </div>
+
+            <button id="nextButton" class="nav-button">
+                →
+            </button>
+
+        </nav>
+
+        <!-- Особенная музыкальная страница -->
+        <section id="specialMusic" class="special-music hidden">
+
+            <div class="vinyl">
+                <div class="vinyl-label">
+                    ♡
+                </div>
+            </div>
+
+            <div class="track-information">
+                <small>НАША ОСОБЕННАЯ ПЕСНЯ</small>
+                <h3>Too Many Nights</h3>
+                <p>Metro Boomin</p>
+            </div>
+
+        </section>
+
+        <!-- Счётчик до встречи -->
+        <section id="meetingSection" class="counter-section hidden">
+
+            <div class="ornament">✧ ☾ ✧</div>
+
+            <h2>Под одной луной</h2>
+
+            <p>До нашей следующей встречи</p>
+
+            <div class="countdown">
+
+                <div class="time-box">
+                    <span id="meetingDays">00</span>
+                    <small>Дней</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="meetingHours">00</span>
+                    <small>Часов</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="meetingMinutes">00</span>
+                    <small>Минут</small>
+                </div>
+
+                <div class="time-box">
+                    <span id="meetingSeconds">00</span>
+                    <small>Секунд</small>
+                </div>
+
+            </div>
+
+            <p id="meetingMessage">
+                Каждый день делает нас немного ближе.
+            </p>
+
+        </section>
+
+    </section>
+
+    <!-- Оглавление -->
+    <div id="contentsModal" class="modal hidden">
+
+        <div class="modal-content">
+
+            <button id="closeContents" class="close-button">
+                ×
+            </button>
+
+            <div class="ornament">✧ ☾ ✧</div>
+
+            <h2>Наша история</h2>
+
+            <div id="chaptersList"></div>
+
+        </div>
+
+    </div>
+
+    <!-- Финальный экран -->
+    <section id="finalScreen" class="screen hidden">
+
+        <div class="final-content">
+
+            <div id="heartStars"></div>
+
+            <div class="glowing-heart">♡</div>
+
+            <h1>
+                Конец книги.<br>
+                <span>Но не нашей истории.</span>
+            </h1>
+
+            <p>
+                В любой вселенной<br>
+                я бы выбрала тебя.
+            </p>
+
+            <!-- Сколько времени мы вместе -->
+            <div class="relationship-counter">
+
+                <small>НАША ИСТОРИЯ ДЛИТСЯ УЖЕ</small>
+
+                <div id="relationshipDays">0</div>
+
+                <span>счастливых дней вместе</span>
+
+                <p>И это только начало...</p>
+
+            </div>
+
+            <!-- Секретные послания -->
+            <div class="secret-section">
+
+                <button id="secretButton" class="gold-button">
+                    Нажми, если соскучился ♡
+                </button>
+
+                <div id="secretMessage" class="secret-message">
+                    Здесь живёт частичка моей любви.
+                </div>
+
+            </div>
+
+            <button id="restartButton" class="secondary-button">
+                Перечитать нашу историю
+            </button>
+
+            <p class="signature">
+                Навсегда твоя Милена
+            </p>
+
+            <div class="ornament">
+                ✧ ─── ∞ ─── ✧
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Музыкальный мини-плеер -->
+    <div id="miniPlayer" class="mini-player hidden">
+
+        <div class="mini-vinyl"></div>
+
+        <div class="mini-track">
+            <small>СЕЙЧАС ИГРАЕТ</small>
+            <span id="currentTrack">Paranoid</span>
+            <small id="currentArtist">Rich Amiri</small>
+        </div>
+
+        <button id="playPauseButton" class="icon-button">
+            Ⅱ
+        </button>
+
+    </div>
+
+    <!-- Аудиофайлы -->
+    <audio id="backgroundMusic" loop preload="metadata">
+        <source src="music/paranoid.mp3" type="audio/mpeg">
+    </audio>
+
+    <audio id="chapterMusic" loop preload="metadata">
+        <source src="music/too_many_nights.mp3" type="audio/mpeg">
+    </audio>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
